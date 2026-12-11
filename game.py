@@ -1,6 +1,7 @@
 import random
 import time
 
+from player import Player
 from draw import draw_d20, draw_d6, draw_d4
 
 def print_dramatic_text(text: str, delay=0.1):
@@ -18,6 +19,8 @@ if __name__ == '__main__':
 
     name = input('Name: ')
     role = input('Role: ')
+
+    player_one = Player()
 
     print('Your name is ' + name + ' and your role is ' + role + '.')
     print_dramatic_text('Our adventure begins in a shady tavern ...')
